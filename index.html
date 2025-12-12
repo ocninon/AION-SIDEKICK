@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AION-SIDEKICK Architecture</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+    <!-- QR Code Generator -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="app">
+        <!-- Navigation / Header -->
+        <header class="app-header">
+            <div class="logo">
+                <img src="AION-SIDEKICK%20AI%20PLATFORM.png" alt="Logo"
+                    style="height: 40px; width: auto; margin-right: 8px;">
+                <span>AION<span class="highlight-text">SIDEKICK</span></span>
+            </div>
+            <div class="controls">
+                <button id="btn-demo" class="cta-btn">
+                    <i class="fa-solid fa-calendar-check"></i> Schedule a Demo
+                </button>
+                <button id="btn-qr" class="icon-btn" aria-label="Scan QR Code"
+                    style="padding: 2px; display: flex; align-items: center; justify-content: center;">
+                    <img src="orlee_contact_qr.png" alt="QR" style="width: 28px; height: 28px; border-radius: 4px;">
+                </button>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Dashboard View -->
+        <main id="dashboard" class="dashboard-container">
+            <!-- Nodes will be injected here via JS -->
+            <div class="loading-state">Initializing Architecture Visualization...</div>
+        </main>
+
+        <!-- Window Container (Overlay) -->
+        <div id="window-container">
+            <!-- Floating windows will be injected here -->
+        </div>
+    </div>
+
+    <!-- Application Logic -->
+    <!-- Core Logic -->
+    <script src="js/core/SearchEngine.js"></script>
+    <script src="js/core/WindowManager.js"></script>
+    <script src="js/core/ContentParser.js"></script>
+
+    <!-- Main Bootstrapper -->
+    <script src="js/DashboardSVG.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Content Modules -->
+    <script src="js/content/99_Contact.js"></script>
+    <script src="js/content/00_Intro.js"></script>
+    <script src="js/content/01_Experience.js"></script>
+    <script src="js/content/02_Intelligence.js"></script>
+    <script src="js/content/03_Knowledge.js"></script>
+    <script src="js/content/04_Platform.js"></script>
+    <script src="js/content/05_Flow.js"></script>
+    <script src="js/content/06_Value.js"></script>
+</body>
+
+</html>
